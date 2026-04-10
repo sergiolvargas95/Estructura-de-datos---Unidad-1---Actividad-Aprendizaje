@@ -19,17 +19,14 @@ func (e *Estudiante) SetPromedio(nuevo float64) {
 }
 
 func main() {
-	// Inicialización y Guardado
 	lista := []Estudiante{
 		{nombre: "Ana", edad: 20, promedio: 4.5},
 		{nombre: "Pedro", edad: 22, promedio: 3.8},
 	}
 
-	// Recorrido y llamada a método
 	for _, est := range lista {
 		est.MostrarInfo()
 	}
 
-	// Modificación
 	lista[1].SetPromedio(4.0)
 }

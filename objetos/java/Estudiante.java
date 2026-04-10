@@ -39,7 +39,6 @@ public class Main {
         listaEstudiantes.add(new Estudiante("Pedro", 22, 3.8));
         listaEstudiantes.add(new Estudiante("Lucia", 19, 4.9));
 
-
         System.out.println("=== LISTA DE ESTUDIANTES (INICIAL) ===");
         for (Estudiante est : listaEstudiantes) {
             est.mostrarInfo();

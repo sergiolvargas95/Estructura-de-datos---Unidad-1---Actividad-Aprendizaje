@@ -23,7 +23,6 @@ class EstudianteObjeto:
             print("Error: Promedio fuera de rango.")
 
 def main():
-    # Creamos una lista de objetos
     estudiantes = [
         EstudianteObjeto("Ana", 20, 4.5),
         EstudianteObjeto("Pedro", 22, 3.8),

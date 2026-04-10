@@ -25,10 +25,8 @@ const listaEstudiantes = [
     new Estudiante("Lucia", 19, 4.9)
 ];
 
-
 console.log("=== LISTA DE ESTUDIANTES (INICIAL) ===");
 listaEstudiantes.forEach(est => est.mostrarInfo());
-
 
 console.log("\n=== ACTUALIZANDO PROMEDIO DE PEDRO ===");
 
