@@ -18,16 +18,16 @@ class GestorLlamadas:
 
         return total
 
-    def obtener_llamada_mas_larga(self):
+    def obtener_llamada_mayor_duracion(self):
         if not self.registro:
             return None
-        mas_larga = self.registro[0]
+        mayor_duracion = self.registro[0]
 
         for llamada in self.registro:
-            if llamada.duracion > mas_larga.duracion:
-                mas_larga = llamada
+            if llamada.duracion > mayor_duracion.duracion:
+                mayor_duracion = llamada
 
-        return mas_larga
+        return mayor_duracion
 
     def mostrar_informe(self):
         print(f"{'ID': <5} | {'Contacto': <15} | {'Duración'}")
@@ -52,7 +52,7 @@ mi_gestor = GestorLlamadas(datos_llamadas)
 
 mi_gestor.mostrar_informe()
 total_minutos = mi_gestor.calcular_total_minutos()
-top_llamada = mi_gestor.obtener_llamada_mas_larga()
+top_llamada = mi_gestor.obtener_llamada_mayor_duracion()
 
 print("-" * 35)
 print(f"Total minutos: {total_minutos}")
