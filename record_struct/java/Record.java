@@ -18,8 +18,6 @@ public class GestionEstudiantes {
         }
 
         // Modificación (Inmutabilidad)
-        // Como es un Record, no podemos hacer e.setPromedio(). 
-        // Reemplazamos la posición con una nueva instancia.
         lista.set(1, new Estudiante(lista.get(1).nombre(), lista.get(1).edad(), 4.0));
     }
 }
